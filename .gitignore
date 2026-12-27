@@ -1,0 +1,9 @@
+刪除區/
+local_config.py
+.env
+.env.*
+__pycache__/
+venv/
+.venv/
+~$*
+desktop.ini
